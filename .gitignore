@@ -1,0 +1,56 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Windows security zone metadata (from downloads)
+*:Zone.Identifier
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# Virtual environment
+venv/
+.venv/
+
+# Testing / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Audio files (large, not for git)
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.m4a
+
+# Checkpoint / resume files
+checkpoints/
+*.checkpoint.json
+
+# Transcription output (generated)
+transcripts/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Secrets
+.env
+.env.*
+secrets/
+
+# Misc
+*.log

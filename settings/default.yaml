@@ -1,0 +1,22 @@
+audio:
+  silence_threshold_db: -40
+  min_silence_duration_ms: 2000
+  min_speech_duration_ms: 500
+  chunk_duration_min: 10
+
+whisper:
+  model_size: "small"
+  language: "ja"
+  beam_size: 5
+  compute_type: "int8"
+  cpu_threads: 4
+
+diarization:
+  min_speakers: null
+  max_speakers: null
+  use_auth_token: ""
+
+output:
+  format: "markdown"
+  include_silence_gaps: true
+  timestamp_format: "HH:MM:SS"

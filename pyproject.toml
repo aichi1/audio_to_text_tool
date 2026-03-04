@@ -1,0 +1,24 @@
+[project]
+name = "meeting-transcriber"
+version = "0.1.0"
+description = "MP3 audio transcription with speaker diarization for meeting logs"
+requires-python = ">=3.10"
+dependencies = [
+    "faster-whisper>=1.0.0",
+    "pyannote-audio>=3.1",
+    "pydub>=0.25.1",
+    "pyyaml>=6.0",
+    "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["src*"]
